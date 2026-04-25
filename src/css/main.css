@@ -325,3 +325,157 @@
         }
     }
 }
+
+@layer components {
+    .mh-shell {
+        @apply min-h-screen bg-slate-50 text-slate-900;
+    }
+    .mh-sidebar {
+        @apply hidden fixed top-0 left-0 h-screen w-64 bg-white border-r border-slate-200 p-6 lg:block;
+    }
+    .mh-sidebar h1 {
+        @apply text-xl font-bold;
+    }
+    .mh-sidebar-subtitle {
+        @apply text-sm text-slate-500 mt-1 mb-6;
+    }
+    .mh-sidebar nav {
+        @apply flex flex-col gap-1;
+    }
+    .mh-sidebar nav a {
+        @apply px-3 py-2 rounded-md text-sm text-slate-600;
+    }
+    .mh-sidebar nav a.active,
+    .mh-bottom-nav a.active {
+        @apply bg-slate-900 text-white;
+    }
+    .mh-main {
+        @apply p-4 pb-24 lg:pl-72 lg:pr-8 lg:pt-8;
+    }
+    .mh-page-header h2 {
+        @apply text-2xl font-semibold;
+    }
+    .mh-page-header p {
+        @apply text-sm text-slate-500 mt-1;
+    }
+    .mh-grid {
+        @apply grid gap-4 mt-4;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    }
+    .mh-card,
+    .mh-section,
+    .mh-auth-card,
+    .mh-table-wrap {
+        @apply bg-white border border-slate-200 rounded-xl p-4;
+    }
+    .mh-section h2,
+    .mh-card h3 {
+        @apply text-base font-semibold mb-3;
+    }
+    .mh-empty {
+        @apply rounded-lg border border-dashed border-slate-300 p-4 bg-slate-50;
+    }
+    .mh-empty-title {
+        @apply text-sm font-medium;
+    }
+    .mh-empty-description {
+        @apply text-xs text-slate-500 mt-1;
+    }
+    .mh-input {
+        @apply w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white;
+    }
+    .mh-button {
+        @apply bg-slate-900 text-white rounded-lg px-3 py-2 text-sm;
+    }
+    .mh-button-secondary {
+        @apply bg-slate-100 text-slate-900;
+    }
+    .mh-button-danger {
+        @apply bg-rose-600;
+    }
+    .mh-filter-tabs {
+        @apply flex gap-2 overflow-auto py-2 mt-3;
+    }
+    .mh-filter-tab {
+        @apply px-3 py-2 rounded-full bg-slate-200 text-xs whitespace-nowrap;
+    }
+    .mh-filter-tab.active {
+        @apply bg-slate-900 text-white;
+    }
+    .mh-list {
+        @apply list-disc pl-5 text-sm text-slate-700 mb-4;
+    }
+    .mh-list-columns {
+        columns: 2;
+    }
+    .mh-bottom-nav {
+        @apply fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 p-2 grid grid-cols-5 gap-1 lg:hidden;
+    }
+    .mh-bottom-nav a {
+        @apply text-[11px] text-center text-slate-600 rounded-md px-1 py-2;
+    }
+    .mh-feedback-fab {
+        @apply fixed bottom-20 right-4 z-40 rounded-full px-4 py-3 text-sm font-semibold bg-indigo-600 text-white shadow-lg;
+    }
+    .mh-feedback-panel {
+        @apply fixed z-50 right-4 bottom-36 w-[min(360px,90vw)] bg-white border border-slate-200 rounded-xl p-4 shadow-xl flex flex-col gap-2;
+    }
+    .mh-feedback-panel h3 {
+        @apply font-semibold mb-1;
+    }
+    .mh-feedback-panel label {
+        @apply text-xs text-slate-600 flex flex-col gap-1;
+    }
+    .mh-auth {
+        @apply min-h-screen bg-slate-50 flex items-center justify-center p-4;
+    }
+    .mh-auth-card {
+        @apply max-w-sm w-full flex flex-col gap-3;
+    }
+    .mh-auth h1 {
+        @apply text-2xl font-semibold mb-3;
+    }
+    .mh-quick-links {
+        @apply flex flex-wrap gap-2;
+    }
+    .mh-quick-links a {
+        @apply text-sm px-3 py-2 rounded-lg bg-slate-900 text-white;
+    }
+    .mh-muted {
+        @apply text-sm text-slate-500 mb-3;
+    }
+    .mh-table {
+        @apply w-full text-sm;
+    }
+    .mh-table th,
+    .mh-table td {
+        @apply p-2 border-b border-slate-200 text-left;
+    }
+    .mh-admin-actions {
+        @apply flex flex-col gap-3;
+    }
+    .mh-button-row {
+        @apply flex gap-2;
+    }
+    .mh-mentor {
+        @apply bg-gradient-to-br from-slate-900 to-indigo-900 text-white;
+    }
+    .mh-battle {
+        @apply bg-gradient-to-br from-orange-500 to-rose-600 text-white;
+    }
+    .mh-vocabulary {
+        @apply bg-emerald-50;
+    }
+    .mh-lessons {
+        @apply bg-blue-50;
+    }
+    .mh-tests {
+        @apply bg-amber-50;
+    }
+    .mh-community {
+        @apply bg-fuchsia-50;
+    }
+    .mh-admin {
+        @apply bg-slate-100;
+    }
+}
